@@ -1,9 +1,12 @@
+
+
+
 <h1 align='center'>LED-Color Shoot Game</h1>
 
 ## Sobre:
 Este repositório aborda um projeto de um jogo de tiro com cores feito para ser visualizado em uma fita de LED. O código foi feito para `ESP32` e você pode ver o esquema de montagem e as peças a seguir.
 
-
+https://github.com/user-attachments/assets/c427eed5-bf29-4468-b082-ce800f015c08
 
 ## 1. Lista de Componentes:
 
