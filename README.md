@@ -113,3 +113,5 @@ A lógica é simples: apertar a cor correspondente ao inimigo que está vindo em
 - **Sem disparo múltiplo:** não dá para sair apertando vários botões ao mesmo tempo — há um bloqueio rápido para impedir isso.
   
 - **Pontuação no fim:** quando a partida acaba, os LEDs verdes mostram a sua pontuação (número de inimigos abatidos).
+
+- **3 Vidas**: Após ser atingido pelo inimigo 3 vezes, a partida acaba.
