@@ -48,7 +48,7 @@ https://github.com/user-attachments/assets/c427eed5-bf29-4468-b082-ce800f015c08
         * ESP32:
             - Fio Marrom = D18
             - Fio Preto = GND
-    - Recomendo ligar o `Esp32` antes de conectar o `Cabo USB Desencapado ou Fonte 5V própria`.
+    - Recomendo ligar o `Esp32` antes de conectar o `Cabo USB Desencapado ou Fonte 5V própria` na energia.
 
 ## 3. Como colocar o código no Esp32:
 
@@ -91,7 +91,6 @@ https://github.com/user-attachments/assets/c427eed5-bf29-4468-b082-ce800f015c08
 ## 4. Como conectar o controle:
 
 1. Grave o código no ESP32 corretamente, conforme as instruções do tópico anterior `3. Como colocar o código no Esp32:`
-
 
 2. Conecte(Não ligue à energia ainda) o circuito conforme mostrado no tópico `2. Esquema do Circuito:`
 
