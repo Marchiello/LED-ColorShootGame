@@ -15,6 +15,8 @@ https://github.com/user-attachments/assets/c427eed5-bf29-4468-b082-ce800f015c08
 
 * `Fita de LED Endereçavel`: Modelo utilizado: WS2812 RGB - 5V
     - **ATENÇÃO**: A fita de LED deve ser **obrigatoriamente ENDEREÇÁVEL**. Fitas de LED comuns não funcionarão nesse projeto, portanto, atente-se a esse detalhe ao comprar e garanta com que seja endereçavel.
+      
+    - **Quantidade de LEDs (`NUM_LEDS`)**: O projeto vem configurado com `126` LEDs por padrão em `game.ino` (`#define NUM_LEDS 126`). Se a sua fita tiver outro tamanho, altere esse valor antes de fazer o `Upload`.
 
 * `Controle de PS4`: Utilizei um Controle de PS4 paralelo, mas **aparentemente** o projeto também aceita outros controles que tenham suporte a conexão com bluetooth. Não garanto o suporte a outros modelos de controle pois não testei nenhum outro.
 
@@ -40,6 +42,7 @@ https://github.com/user-attachments/assets/c427eed5-bf29-4468-b082-ce800f015c08
 <img src="media/esquema.png">
 
 * ATENÇÃO:
+    - Confira a configuração de `NUM_LEDS` (e demais parâmetros como `LED_PIN` e `BRIGHTNESS`) no arquivo [`game.ino`](game.ino).
     - Se atente as polaridades do capacitor no protoboard.
     - A imagem do `Esp32` não está 100% fiel, portanto atente-se ao nome dos pinos e não à posição.
         * ESP32:
