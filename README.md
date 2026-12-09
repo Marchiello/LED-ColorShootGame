@@ -106,3 +106,11 @@ https://github.com/user-attachments/assets/c427eed5-bf29-4468-b082-ce800f015c08
 7. Com o Bluetooth do controle ligado, o ESP32 fará a conexão automaticamente(caso o controle não faça pareamento com outro dispositivo antes disso).
 
 8. Clique em algum botão para iniciar o jogo.
+
+## 5. Como funciona o jogo?
+
+A lógica é simples: apertar a cor correspondente ao inimigo que está vindo em sua direção. Fiz o projeto pensando nas cores dos botões de PlayStation, portanto é possível ter um bom desempenho logo de começo caso já esteja acostumado com esse detalhe.
+
+- **Sem disparo múltiplo:** não dá para sair apertando vários botões ao mesmo tempo — há um bloqueio rápido para impedir isso.
+  
+- **Pontuação no fim:** quando a partida acaba, os LEDs verdes mostram a sua pontuação (número de inimigos abatidos).
